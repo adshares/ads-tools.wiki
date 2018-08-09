@@ -26,6 +26,35 @@ cd ads-tools
 
 # Usage
 
+## ADS Service
+
+```
+usage: ads-service [-h] [-w WORKING_DIR] [-g GENESIS_URL] [-f]
+                   {start,stop,restart,configure,status}
+
+Maintenance service for the ADS network.
+
+positional arguments:
+  {start,stop,restart,configure,status}
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -w WORKING_DIR, --working-dir WORKING_DIR
+                        working directory (default "~/.adsd")
+  -g GENESIS_URL, --genesis-url GENESIS_URL
+                        URL to genesis file (default official genesis)
+  -f, --force
+```
+
+### Examples
+
+To join the ADS network, start the node:
+
+```bash
+sudo ads-service start
+sudo ads-service status
+```
+
 ## ADS Monitor
 
 ```
